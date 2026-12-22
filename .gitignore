@@ -1,0 +1,14 @@
+# Your own settings and login (see "Your own settings" in the README)
+config.json
+.spotify_token.json
+genres.json
+server/server.env
+
+# Your data
+data/
+server-data/
+backups/
+
+# Clutter
+__pycache__/
+.DS_Store
